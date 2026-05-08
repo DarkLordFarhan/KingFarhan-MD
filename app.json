@@ -1,0 +1,42 @@
+{
+  "name": "KingFarhan MD",
+  "description": "KingFarhan MD WhatsApp Multi-Device Bot with 50+ commands",
+  "keywords": [
+    "whatsapp",
+    "bot",
+    "baileys",
+    "multi-device"
+  ],
+  "env": {
+    "PHONE_NUMBER": {
+      "description": "Your WhatsApp phone number with country code (e.g. 2348012345678)",
+      "required": true
+    },
+    "OWNER_NUMBER": {
+      "description": "Owner's phone number for owner-only commands (defaults to PHONE_NUMBER)",
+      "required": false
+    },
+    "BOT_NAME": {
+      "description": "Bot display name",
+      "value": "KingFarhan MD"
+    },
+    "PREFIX": {
+      "description": "Command prefix character",
+      "value": "."
+    },
+    "NODE_ENV": {
+      "value": "production"
+    }
+  },
+  "formation": {
+    "worker": {
+      "quantity": 1,
+      "size": "free"
+    }
+  },
+  "buildpacks": [
+    {
+      "url": "heroku/nodejs"
+    }
+  ]
+}

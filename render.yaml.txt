@@ -1,0 +1,18 @@
+services:
+  - type: worker
+    name: kingfarhan-md
+    runtime: node
+    buildCommand: npm install
+    startCommand: node index.js
+    envVars:
+      - key: PHONE_NUMBER
+        sync: false
+      - key: OWNER_NUMBER
+        sync: false
+      - key: BOT_NAME
+        value: KingFarhan MD
+      - key: PREFIX
+        value: "."
+      - key: NODE_ENV
+        value: production
+    autoDeploy: true
